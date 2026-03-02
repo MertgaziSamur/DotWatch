@@ -1,0 +1,20 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/DotWatch.Core/DotWatch.Core.csproj" />
+    <Project Path="src/DotWatch.AspNetCore/DotWatch.AspNetCore.csproj" />
+    <Project Path="src/DotWatch.EntityFrameworkCore/DotWatch.EntityFrameworkCore.csproj" />
+    <Project Path="src/DotWatch.Storage.Relational/DotWatch.Storage.Relational.csproj" />
+    <Project Path="src/DotWatch.Exporter.Prometheus/DotWatch.Exporter.Prometheus.csproj" />
+    <Project Path="src/DotWatch.Exporter.OpenTelemetry/DotWatch.Exporter.OpenTelemetry.csproj" />
+    <Project Path="src/DotWatch.Exporter.Elasticsearch/DotWatch.Exporter.Elasticsearch.csproj" />
+  </Folder>
+  <Folder Name="/samples/">
+    <Project Path="samples/DotWatch.Sample.WebApi/DotWatch.Sample.WebApi.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/DotWatch.Core.Tests/DotWatch.Core.Tests.csproj" />
+    <Project Path="tests/DotWatch.AspNetCore.Tests/DotWatch.AspNetCore.Tests.csproj" />
+    <Project Path="tests/DotWatch.Storage.Relational.Tests/DotWatch.Storage.Relational.Tests.csproj" />
+    <Project Path="tests/DotWatch.Exporters.Tests/DotWatch.Exporters.Tests.csproj" />
+  </Folder>
+</Solution>
